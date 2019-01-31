@@ -2,7 +2,7 @@
 
 The production of printed circuits is accessible to the general public. can reach a precision of 5 mils (which would be 0.127 mm). For this you have to go through several steps:
 
-Circuit design on KiCad (non-proprietary software)
+Circuit design on KiCad
 
 Printing the circuit on a layer. we can get good results with recycled materials but we use Toner Transfer paper as a layer. We print on an assembly of a copper foil on a sheet of polyimide or fibreglass (the copper layer is usually 35μm). The printer needs to be set to the most accurate print resolution. 
 
